@@ -6,6 +6,21 @@ import plotly.express as px
 import streamlit as st
 from data_utils import load_sales_data
 
+st.markdown("""
+<style>
+/* Hide Streamlit footer */
+footer {
+    visibility: hidden;}
+/* Hide Streamlit header */
+header {
+    visibility: hidden;}
+/* Hide Deploy button */
+.stDeployButton {
+    display: none;}
+</style>
+""", unsafe_allow_html=True)
+
+
 # PAGE CONFIGURATION
 st.set_page_config(
     page_title="Retail Sales Analytics",
