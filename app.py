@@ -12,8 +12,7 @@ st.set_page_config(
     page_icon="📊",
     layout="wide",
     initial_sidebar_state="expanded")
-DATA_PATH = Path(__file__).resolve().parent / "data" / "superstore.csv"
-
+DATA_PATH = Path(__file__).resolve().parent / "superstore.csv"
 # CUSTOM STYLING
 
 st.markdown(
